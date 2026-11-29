@@ -22,7 +22,7 @@ Prior ledger row = Electric Wall Heaters (hook 3, villain D). This one: **hook 6
 ## THE SIX (proposed)
 | Slot | Pick | ASIN | INTERNAL ONLY (rating / count / badge / cart) | Independent coverage |
 |---|---|---|---|---|
-| #6 entry: cans, drums, no wiring | Bonviee Cordless 5 GPM Fuel Transfer Pump with Auto-Stop (DeWalt 20V / Milwaukee 18V / 12V plug) | B0GWCRR6P5 | 4.4 / 282 / 200+ / yes | none — UNTESTED |
+| #6 entry: cans, drums, no wiring | CRESTWAVE 5 GPM Cordless Fuel Transfer Pump with Auto-Stop (DeWalt 20V / Milwaukee 18V / 10 ft 12V cable) | B0GY4G22XJ | 4.6 / 17 / 100+ / yes | none — UNTESTED |
 | #5 value 12V truck kit | Ensurix KEX-15B 12V 15 GPM Fuel Transfer Pump with Manual Nozzle & Hose | B0H1R8YV42 | 4.6 / 44 / 200+ / yes | none — UNTESTED |
 | #4 budget farm tank on AC | BLACKHORSE-RACING 110V AC 16 GPM Self-Priming Diesel Transfer Pump | B07SSHSH6H | 4.0 / 588 / 100+ / yes | none — UNTESTED |
 | #3 big equipment, high flow | Fill-Rite FR4204H 12V 20 GPM Fuel Transfer Pump (Pump Only) | B00CXG3WAY | 4.3 / 435 / 100+ / yes | roundup mentions only (affiliate lists; not used) |
@@ -39,19 +39,19 @@ Prior ledger row = Electric Wall Heaters (hook 3, villain D). This one: **hook 6
 - Dropped: OMT B019ZD3U90 (no badge on dp, rating not rendered), Ensurix 15 GPM auto-nozzle B0FMT7QXV3 (no badge), TaskStar (no badge, 4.0), VEVOR cast-iron 15 GPM (4.0, kept as a reserve), VEVOR 20 GPM / 10 GPM (3.8), FR1210HA1 / FR710VN / FR4210H (no badge), LUXPLLUSO battery 15 GPM (4.1, 50+, sponsored generic, reserve), Ecarke cordless 3.2 GPM (slower twin of #6), FR1204H (= the FR1210H pump without the kit, near-identical).
 
 ## SPEC MATRIX (listing first; "n/p" = maker does not publish)
-| Item | #6 Bonviee | #5 Ensurix KEX-15B | #4 BLACKHORSE | #3 FR4204H | #2 FR610HA | #1 FR1210H |
+| Item | #6 CRESTWAVE | #5 Ensurix KEX-15B | #4 BLACKHORSE | #3 FR4204H | #2 FR610HA | #1 FR1210H |
 |---|---|---|---|---|---|---|
-| Power | DeWalt 20V / Milwaukee 18V battery or 12V lighter plug; battery not included | 12V DC, prewired cord with battery clamps | 110V AC 60 Hz, 550 W | 12V DC, 18 ft 12 AWG cable (series spec) | 115V AC, lead wire only | 12V DC, 18 ft 12 GA cable |
-| Rated flow | up to 5 GPM (19 L/min) | up to 15 GPM | 5.25–15.75 GPM (20–60 L/min); spec table says ~12 GPM | 20 GPM; "tanks from 20–80 gal" (FR4210H bullet) | 15 GPM | 15 GPM |
+| Power | DeWalt 20V / Milwaukee 18V battery or 10 ft 12V cable (lighter plug + clamps); battery not included | 12V DC, prewired cord with battery clamps | 110V AC 60 Hz, 550 W | 12V DC, 18 ft 12 AWG cable (series spec) | 115V AC, lead wire only | 12V DC, 18 ft 12 GA cable |
+| Rated flow | 5 GPM ("empties a 5-gal can in about 60 s") | up to 15 GPM | 5.25–15.75 GPM (20–60 L/min); spec table says ~12 GPM | 20 GPM; "tanks from 20–80 gal" (FR4210H bullet) | 15 GPM | 15 GPM |
 | Duty cycle | n/p | "30+ minutes continuous" | "Continuous duty cycle" (spec table) | 30 min on/off | 30 min on/off | 30 min (Alberta test + retailers) |
-| Fuels | gasoline, diesel, oil, water | gasoline, diesel, kerosene | diesel, kerosene, biodiesel; **not gasoline** | gas, diesel, kerosene, E15, M15, B20 | same as #3 | same as #3 |
-| Pump / body | ABS housing | cast iron, pure copper motor | iron, self-priming, 2800 rpm | cast iron rotary vane | cast iron rotary vane | cast iron rotary vane |
-| Mount / ports | 4 can adapters (2, 2.1, 2.75, 3.75 in) | 2 in NPT bung; 1 in inlet, 3/4 in outlet | 1 in hose barbs | 2 in bung; 1 in ports + 1 in street elbow | bung; 1 in inlet, 3/4 in outlet | bung; 1 in inlet, 3/4 in outlet |
+| Fuels | gasoline, diesel, kerosene, light oils, non-potable water | gasoline, diesel, kerosene | diesel, kerosene, biodiesel; **not gasoline** | gas, diesel, kerosene, E15, M15, B20 | same as #3 | same as #3 |
+| Pump / body | plastic one-piece housing, FKM O-rings; rotary vane (spec table) | cast iron, pure copper motor | iron, self-priming, 2800 rpm | cast iron rotary vane | cast iron rotary vane | cast iron rotary vane |
+| Mount / ports | 5 can adapters (2.0, 2.1, 2.75, 3.75 in + universal); 1.08 in intake, 22 in tube | 2 in NPT bung; 1 in inlet, 3/4 in outlet | 1 in hose barbs | 2 in bung; 1 in ports + 1 in street elbow | bung; 1 in inlet, 3/4 in outlet | bung; 1 in inlet, 3/4 in outlet |
 | Lift | n/p | n/p | suction distance 5 m (listing) | pulls from 8 ft depth, discharges to 37 ft | 8 ft / 37 ft | 8 ft / 37 ft |
-| Kit | 51 in hose, trigger nozzle, auto-stop + beep | stainless telescoping suction pipe, rubber hose, manual nozzle + swivel, nozzle rack | pump only | pump only: elbow, 5 ft ground wire, wire nuts, PTFE tape | 3/4 in x 12 ft hose, auto nozzle, 34 in telescoping pipe, elbow, PTFE | 3/4 in x 12 ft hose, manual nozzle, 34 in pipe, 18 ft cable, ground wire, elbow, PTFE |
-| Protection | auto-stop sensor | thermal + overload, IP55, -25 to 50°C | n/p | thermal overload; 180° rotating junction box | thermal overload | thermal overload |
-| Weight | 1.5 lb | n/p (8 x 10.2 x 13.4 in) | n/p (5 x 9.4 x 6.25 in) | 22 lb | 32 lb | 25 lb |
-| Warranty | n/p | n/p | n/p | limited lifetime (4200 series) | limited lifetime (600 series) | limited lifetime (1200 series) |
+| Kit | 56 in reinforced PVC hose, auto-stop nozzle + beep/LED, 12V cable + clamps | stainless telescoping suction pipe, rubber hose, manual nozzle + swivel, nozzle rack | pump only | pump only: elbow, 5 ft ground wire, wire nuts, PTFE tape | 3/4 in x 12 ft hose, auto nozzle, 34 in telescoping pipe, elbow, PTFE | 3/4 in x 12 ft hose, manual nozzle, 34 in pipe, 18 ft cable, ground wire, elbow, PTFE |
+| Protection | nozzle auto-stop sensor | thermal + overload, IP55, -25 to 50°C | n/p | thermal overload; 180° rotating junction box | thermal overload | thermal overload |
+| Weight | 1.5 lb (bullet); spec table 1.08 kg = likely shipping weight | n/p (8 x 10.2 x 13.4 in) | n/p (5 x 9.4 x 6.25 in) | 22 lb | 32 lb | 25 lb |
+| Warranty | 1 year | n/p | n/p | limited lifetime (4200 series) | limited lifetime (600 series) | limited lifetime (1200 series) |
 
 ## HOOK — type 6 CATEGORY LIE: "the GPM on the box"
 Every pump is sold by one number: gallons per minute. Alberta Agriculture's farm-machinery lab put a Fill-Rite 1210 on a diesel tank with a full 12V battery: **9.9 GPM measured, 8% under the maker's rating, then another 9% lower with just 3 ft of suction and 9 ft of discharge head.** Fill-Rite's own manuals say the curves assume 3 ft of suction lift, that "actual flow rate may vary", and that you should expect lost flow whenever the nozzle sits higher than the pump. Its own listing adds that a 10-micron filter costs flow compared with a 30-micron one. Promises: which number to trust, the 2.7 GPM pump reviewers call best value, and the free check that gets the flow back. No pick brands in the hook; Alberta Agriculture is named.
@@ -69,7 +69,7 @@ Ratings are open-discharge numbers. Measured: 9.9 GPM at zero head → −9% wit
 Before blaming the pump: keep the nozzle no higher than the pump outlet; use the shortest hose that reaches; pick a 30-micron filter over a 10-micron one for diesel transfer unless the equipment needs finer filtering; change the filter every six months or when flow drops (Fill-Rite manual). For the duty cycle, Alberta's 30-minute cycle moved 271–297 gal, so a 30-min cool-down only matters for 300+ gal days. Sources: FR4210GBFQ instructions, FR4410DBFQ manual, Fill-Rite listing text, Alberta page.
 
 ## CALLBACKS
-- C1: #6 needs no wiring (tool battery or 12V plug) → paid at #1, which needs an 18 ft cable run to the battery, ground wire included.
+- C1: #6 needs no wiring (tool battery or 12V cable) → paid at #1, which needs an 18 ft cable run to the battery, ground wire included.
 - C2: #3 FR4204H is pump only (no hose or nozzle) → paid at #2, which comes with a 12 ft hose and an **automatic** nozzle.
 - "So why isn't it number one?" at #2: AC only and 32 lb; it stays with the tank, it doesn't ride in the truck.
 
@@ -91,7 +91,15 @@ Before blaming the pump: keep the nozzle no higher than the pump outlet; use the
 - Flow-loss % for a filter or nozzle: Fill-Rite publishes direction, not a number → never quantify it.
 - BLACKHORSE flow range (5.25–15.75 GPM bullets vs ~12 GPM spec table) → speak "up to about 16 GPM" or skip.
 - UL listing not verified per listing → don't claim it.
-- Bonviee/Ensurix/BLACKHORSE warranty not published → say so.
+- Ensurix/BLACKHORSE warranty not published → say so. CRESTWAVE (#6): 1-year warranty (listing).
 - Spec cross-match against the linked listings is done for every number in the matrix (bullets + spec table + description).
 
 **Scrape.do for this research: 28 page(s), 280 credits.**
+
+
+## 2026-11-29 — #6 REPLACED: Bonviee → CRESTWAVE
+- Bonviee B0GWCRR6P5 returned 404 "Page Not Found" via Scrape.do; a Bonviee brand search returned no Bonviee listing at all. User chose CRESTWAVE.
+- New #6: CRESTWAVE 5 GPM Cordless Fuel Transfer Pump with Auto-Stop, B0GY4G22XJ — 4.6 / 17 ratings / 100+ past month / in stock, buy box yes. MPN listed as BPC000 (looks like a placeholder, so not used in the spoken name).
+- Conflicts named: title says 60" hose, bullet + spec table say 56 in (script uses 56). Weight: bullet 1.5 lb vs spec table 1.08 kg (taken as shipping weight; script uses 1.5 lb). A carry bag is mentioned in the bullet but not in "What's in the box" (not spoken).
+- Thin rating count (17) is the trade-off; the alternative Ecarke B0G648BQ9F (4.2 / 284 / 500+) is only 3.8 GPM and would have broken the #6 flow lines and villain "almost twice that flow" line.
+- Scrape.do for this fix: 6 pages, 60 credits.
