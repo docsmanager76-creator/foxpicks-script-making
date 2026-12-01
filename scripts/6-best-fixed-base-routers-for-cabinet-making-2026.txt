@@ -1,0 +1,123 @@
+##HOOK
+Two of the six routers on this list list the exact same motor figures on the spec sheet. Twelve amps, two and a quarter horsepower. Not close, the same. Popular Woodworking tested ten midsize routers and checked how far each collet rises above the base, and most rise no more than three eighths of an inch. The motor numbers predicted none of it. Fine Woodworking tested some of these too, and the reviews do not fully agree. Here is what is coming. Six fixed base routers for cabinet work, the spec buyers shop by that does not predict results, one villain a magazine still praises, and a free habit that protects every cut you make. All the product links are in the description.
+
+##P6
+Number six, the Bosch PR20EVS Colt 1.0 HP Variable-Speed Palm Router.
+
+This is for the small jobs in cabinet making, like hinge mortises, trimming edge banding, and rounding over a drawer front.
+
+It is a one horsepower motor that draws five point six amps, with a speed dial from sixteen thousand to thirty-five thousand rpm. The box holds one quarter inch collet, and that is the only collet size, so every bit you own needs a quarter inch shank. The aluminum fixed base takes bits up to one and five sixteenths of an inch across, and depth moves two ways, a quick macro slide and then a fine micro turn. It weighs three point three pounds, lighter than the Makita at number five. Bosch gives it a one year limited warranty, and the box holds the router, the fixed base, the collet, and two wrenches.
+
+Hold that number, thirty-five thousand, because the number one router here stops at twenty-five thousand.
+
+Now, the honest limits. I found no outlet that tested this exact router, so every figure here is the maker's. The quarter inch collet rules out raised panel bits, which hurts if you want one router for everything and does not matter for a trim router.
+
+Its place in the lineup is the entry pick, and the smallest.
+
+Buy it for hardware and edge work. Do not buy it as your only router.
+
+##P5
+Number five, the Makita RT0701C 1-1/4 HP Compact Router.
+
+This is for the cabinet maker who wants a fixed base for edge profiles, rabbets, and template work.
+
+Bob Vila tested this router with its fixed base and named it Best Bang for the Buck. It weighs three point nine pounds. The motor is one and a quarter horsepower and six point five amps, with a speed dial from ten thousand to thirty thousand rpm, five thousand below the Colt. Depth moves on a rack and pinion system. The fixed base accepts standard template guides. Makita gives it a one year warranty for defects in materials and workmanship, and the box holds the router and its fixed base.
+
+Here is the myth I promised. Horsepower. Bosch writes two point two five, max, on its listing. DeWalt writes maximum motor horsepower on its own. The honest number is amps. Popular Woodworking tested a fifteen amp router whose collet rose only five sixteenths of an inch above the base, while a twelve amp one rose three eighths. You're buying amps and collet height, not a horsepower sticker.
+
+Now, the honest limits. The tester says it slowed in oak until the tester took lighter pressure and two or three extra passes. That hurts on hardwood stock and does not matter on plywood.
+
+Its place in the lineup is the compact pick.
+
+Buy it for handheld work. Skip it for a router table.
+
+##P4
+Number four, the DEWALT DCW600B 20V Max XR Brushless Cordless Router.
+
+This is for the cabinet installer who trims, scribes, and profiles on site, where an extension cord is a trip hazard.
+
+Bob Vila named it Best Overall, and its tester wrote that the edge profiles came out as smooth and precise as those from larger routers. It is a brushless motor on a twenty volt platform, sold tool only, so the battery and charger are not in the box. The speed dial tops out near twenty-five thousand rpm. The listing adds an electronic brake that stops the bit sooner after you release the switch, soft start, dual LEDs, a depth adjustment ring, and a release clamp for quick bit and base changes. It weighs about four pounds without the battery, almost the same as the Makita. The listing states no warranty term, and the box holds the router motor, the fixed base, one wrench, and the manual.
+
+Now, the honest limits. It takes quarter inch bits only. The same review calls that a personal choice and says it suits smaller projects better than commercial work. That hurts if you run raised panel bits and does not matter for hinge plates and edge banding.
+
+Its place in the lineup is the cordless pick, and the only one without a cord.
+
+Buy it if you already own the batteries. Skip it if you need a router for the table.
+
+##VILLAIN
+Before the top three, the promise I made. The Bosch MRC23EVSK 2.3 HP Combination Plunge and Fixed-Base Router Kit.
+
+Popular Woodworking called it the Heavy-Hitter and gave top marks for the fixed base's balance and performance. On paper it is clever, with fifteen amps and a fixed base with threaded holes for a router table.
+
+Now the catch. In that same test its collet rose only five sixteenths of an inch above the base, it needs adapters for standard bushings, and it cannot be used with a standalone router lift. Bob Vila's Bosch picks are the 1617 kit and a plunge router, different machines.
+
+A table router that can't take a lift is a handheld with extra steps.
+
+If you want a table, go to number one. Buy this only if you want a single Bosch kit and never plan on a lift, or don't buy it.
+
+##P3
+Number three, the SKIL RT1323-00 10 Amp Fixed Base Router.
+
+This is for the first full size router in a cabinet shop, one that takes half inch bits.
+
+It is a ten amp motor, listed at two horsepower. The listing gives the low end of the speed range two different ways, so I trust only the top, twenty-five thousand rpm. It has soft start, a speed dial, and a die-cast housing, and depth has three coarse stops plus a micro adjust. The box holds the router, a parallel guide, a collet wrench, a dust extraction adapter, and both quarter inch and half inch collets. It weighs seven point seven pounds, more than twice the Makita. SKIL gives it a one year limited warranty. Hold that, one year.
+
+Bob Vila tested the fourteen amp combo kit from the same maker, not this exact model. Its fixed base had a depth screw that worked on a router table, quarter inch bits were hard to tighten, and changing speed on the table meant lifting the router off it.
+
+Now, the honest limits. No outlet I found tested this exact router, and ten amps sits below the top two. That hurts when you swing a big bit through hardwood and does not matter for shop cabinets in plywood.
+
+Its place in the lineup is the full size value pick.
+
+Buy it for a first table router. Skip it if you want a three year warranty.
+
+##P2
+Number two, the DEWALT DW618 2-1/4 HP Fixed Base Router.
+
+This is for the shop that wants a heavy handheld fixed base and a warranty to match.
+
+It is a twelve amp motor, listed as two and a quarter maximum horsepower, running eight thousand to twenty-four thousand rpm with feedback control and soft start. A micro-fine depth ring moves in sixty-fourths of an inch, and a tool-free cam lock holds depth. The clear base lets you see the cut. The box holds the motor pack, the fixed base, quarter inch and half inch collets, and a wrench. DeWalt gives it a three year limited warranty. Remember the one year at number three? This is triple that.
+
+Popular Woodworking tested this motor and called the combo the Smooth Operator, with the best dust collection in its test, but it found the collet rises only three eighths of an inch. Bob Vila adds that the fixed base has no through-the-base height screw, so it works best with a lift.
+
+So why isn't it number one? Because the Bosch listing is built around the table, and this one never mentions it.
+
+Now, the honest limits. A spindle lock sometimes made bit removal hard, per that review. That hurts at a table and does not matter in your hands.
+
+Its place in the lineup is the heavy handheld pick.
+
+Buy it for handheld work. Skip it for a table.
+
+##P1
+Number one, the Bosch 1617EVS 2.25 HP Fixed-Base Router.
+
+This is for the cabinet maker who wants a full size router for the table and the hand, and does not want to think about it.
+
+The motor is twelve amps, listed as two and a quarter, max, horsepower, with a speed dial from eight thousand to twenty-five thousand rpm. Remember the Colt's thirty-five thousand? Big bits want slower speeds, so the low end matters more. Constant response circuitry holds the speed under load. The base has a threaded three hole pattern for mounting in a router table, and both quarter inch and half inch collets come in the box with two wrenches. Fine Woodworking measured runout at three thousandths of an inch and praised the micro scale on the depth adjustment, and Tools in Action found it quieter than a DeWalt. Bosch gives it a one year limited warranty.
+
+Now, the honest limits. Popular Woodworking found the collet too short for easy bit changes in a table. Fine Woodworking added slippery grips, a dark base plate, and two wrenches for every bit change. That hurts at the table and does not matter in your hands.
+
+Its place in the lineup is the best overall pick.
+
+Buy it if you want one router for the table and the hand. Skip it if you want a three year warranty.
+
+That's why it's number one.
+
+##FREE
+Here is the free upgrade, and it works on every router here.
+
+The enemy is a bottomed-out bit. If the shank sits hard against the bottom of the collet, it can work loose while the bit spins, and Fine Woodworking warns about exactly that.
+
+So seat the bit all the way in, then pull it back about an eighth of an inch, though some makers say a sixteenth. Hand tighten first, then finish with the wrench. Put at least an inch of shank in the collet when the bit allows it.
+
+Then take lighter passes. Remember the Makita slowing in oak? Two or three extra light passes fixed it.
+
+That habit costs nothing, and it decides whether the bit stays where you put it.
+
+##TAIL
+Before you pay, ask one question: how far does the collet rise above the base, and does the base bolt to my table? No product page I read gives you that number.
+
+All six are linked in the description, plus the villain. On each listing, check the box list. The DeWalt cordless ships tool only, with no battery, and the Colt takes quarter inch bits only.
+
+Quick recap. For hardware and edge trim, the Bosch Colt. For light handheld profiles, the Makita. For cordless work on site, the DeWalt cordless. For a first half inch table router, the SKIL. For a heavy handheld with a long warranty, the DeWalt DW618. And for one router at the table and in the hand, the Bosch 1617EVS.
+
+Prices move fast, so check before you buy. Tell me in the comments whether your router lives in a table or in your hands, because that split decides the next video.

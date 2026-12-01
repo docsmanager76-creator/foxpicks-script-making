@@ -1,0 +1,123 @@
+##HOOK
+One hundred forty feet per second. That is how fast the rim of a four-inch buffing wheel moves at the top speed of one machine on this list. Another machine here, the slow-speed one, moves its rim at about sixty-one.
+
+For a knife blade, that number matters more than horsepower, because heat builds where the cloth meets the steel. Knifemakers on forums say too much heat can ruin an edge's temper.
+
+No outlet I could find has tested a bench buffer, so I worked out rim speed for every machine from its own wheel size and RPM. Six made the list. I'll show you which one most knifemakers should buy, why RPM is the wrong number to shop by, and a popular polisher I would keep away from blades. All the product links are in the description.
+
+##P6
+Number six, the XtremepowerUS 6-Inch Bench Buffer Polisher, 1/2 HP.
+
+This is for the hobbyist who wants to try buffing small parts, hardware and the odd pocketknife without a big machine.
+
+XtremepowerUS gives it a half-horsepower motor on a cast iron base, which is there to soak up vibration. The shafts are extra long and run on ball bearings, so you have clearance around the motor housing for bigger pieces. It is double-ended, so you can load one wheel with a cutting compound and the other with a finishing compound and move between them without changing anything. In the box you get two wheels, a fiber wheel for rust removal and a cotton wheel for polishing.
+
+Hold that idea of two wheels and two compounds, because every machine on this list works the same way, and number one simply does it with a lot more control.
+
+Now, the honest limits. The listing contradicts itself. The title says six inches, one bullet says dual eight-inch cotton wheels, and another says two six-inch wheels. It never states its RPM, so I cannot work out its rim speed. No outlet I found tested it, and the listing names no warranty. Measure the wheels when it arrives, and buy replacement wheels by the arbor size, not by the title.
+
+Its place in the lineup is the entry point. Buy it for small metal parts. Skip it if knives are the main job.
+
+##P5
+Number five, the VEVOR Bench Buffer Polisher, 1/2HP, 0 to 8000 RPM, with Stepless Speed Control.
+
+This is for the jeweler, model maker or small-knife maker who wants speed control in a machine that weighs about five pounds.
+
+VEVOR rates it at half a horsepower and 3.27 amps, with a stepless dial from zero to eight thousand RPM. The base is cast aluminum on rubber feet, and it measures about eight by five by five inches. In the box you get two four-inch cotton wheels, three three-inch abrasive fiber wheels, a bar of compound, a wrench and two tapered spindles.
+
+Now, the myth. Higher RPM means a better polish. What heats a blade is rim speed, and rim speed depends on wheel size as much as RPM. At full speed, this four-inch wheel's rim moves about one hundred forty feet per second. Turn the dial down to about thirty-eight hundred and it matches the slow eight-inch machine at number two. You are buying rim speed, not RPM.
+
+Now, the honest limits. Four-inch wheels give you a small contact patch, so a full-size chef's knife takes many passes. The listing names no warranty, and no outlet I found tested it. And the dial makes it easy to run far faster than a blade needs.
+
+Its place in the lineup is the compact variable-speed pick. Buy it for small work. Skip it for long blades.
+
+##P4
+Number four, the Woodskil 8-Inch 3/4HP Benchtop Buffer Polisher, 4.8A, 3600 RPM.
+
+This is for the metalworker polishing hardware, tools and trim, where power under load matters more than gentle speed.
+
+Woodskil rates the induction motor at three-quarters of a horsepower and 4.8 amps, at a fixed thirty-six hundred RPM. It is the most powerful single-speed machine here. It runs dual eight-inch cotton wheels on long ball-bearing shafts, so you can polish wide pieces without repositioning. The iron base has predrilled holes for bolting it down. The switch takes a safety key, so nobody else can start it. Woodskil also claims low noise and says it is built for long sessions without overheating. Woodskil backs it with a two-year limited warranty.
+
+Now, the rim speed. An eight-inch wheel at thirty-six hundred RPM moves its rim at about one hundred twenty-six feet per second. That is fast work on stainless trim and brass. It is also roughly double the speed knifemakers on forums prefer for blades.
+
+Now, the honest limits. There is only one speed, so you cannot slow it for a blade, and no outlet I found tested it. The power claims and the no-overheating claim are the maker's.
+
+Remember the two-compound setup from number six. On this machine, both wheels always run at full speed.
+
+Its place in the lineup is the power pick. Buy it for metal parts. Skip it if knives come first.
+
+##VILLAIN
+Before the top three, the promise I made. The OPAVIOC Jewelry Polisher, the variable-speed bench buffer you will see in many online roundups.
+
+Here is the steel-man. Several online roundups list it as their variable-speed pick, and some pitch its low speed as safe for knife temper. The listing gives it a range of seventeen-fifty to eighty-five hundred RPM, six four-inch cotton wheels, two fiber wheels, compound and safety glasses.
+
+Now the problem. Its own listing sells it for jewelry, chains, gems and dental work, with a three-hundred-twenty-watt motor, smaller than the half-horsepower machines here. At top speed, its four-inch rim moves about one hundred forty-eight feet per second. At its slowest, a small four-inch wheel needs many passes on a full blade.
+
+A jewelry polisher on a chef's knife is a ring buffer with extra steps.
+
+Buy number two for blades. Keep this one for rings, or skip it.
+
+##P3
+Number three, the Woodskil 8-Inch 1/2HP Dual Speed Benchtop Buffer Polisher, 1725/3450 RPM.
+
+This is for the knifemaker who also polishes hardware, and wants a slow speed for blades and a fast one for everything else.
+
+Here is the slow speed the hook promised. Woodskil gives this one a half-horsepower brushless induction motor with two speeds, seventeen twenty-five and thirty-four fifty RPM. On its eight-inch cotton wheels, that puts the rim at about sixty feet per second on low and about one hundred twenty on high. Low is roughly what knifemakers on forums say they prefer for blades. High is there for brass, steel parts and fast cutting with compound.
+
+It draws 1.8 amps on low and 3.1 on high,. The shafts are long and ball-bearing supported. The cast iron base has predrilled mounting holes, and Woodskil gives a two-year limited warranty.
+
+Now, the honest limits. Half a horsepower can bog down if you lean hard into a big wheel with heavy compound. No outlet I found tested it.
+
+So why isn't it number one? Because the speeds are fixed at two, and the machine at number one lets you dial any speed between them and stop the wheel fast.
+
+Its place in the lineup is the knifemaker's dual-speed pick. Buy it for mixed work. Skip it if you want full speed control.
+
+##P2
+Number two, the POWERTEC 8-Inch Slow Speed Bench Buffer, 1/2 HP, 1750 RPM.
+
+This is for the knifemaker who only buffs blades and wants a machine that cannot run too fast.
+
+POWERTEC builds it around a half-horsepower induction motor drawing 2.5 amps and turning a fixed seventeen-fifty RPM. POWERTEC says the slow speed is there to prevent overheating. On the eight-inch wheels, the rim moves at about sixty-one feet per second, the gentlest full-size machine on this list. You cannot accidentally dial it up.
+
+The wheels are eight inches with a wobble-free profile, on a long shaft that gives clearance for larger pieces. A cast iron base cuts vibration. The switch takes a safety key, and the base keeps the wheels steady at full load. POWERTEC also pitches it for honing lathe tools and keeping sharp edges on blades, and for polishing wood, stone and hard plastics.
+
+Remember the rim speed math from number five. This is the slow side of that comparison, without a dial to manage.
+
+Now, the honest limits. At one fixed speed, heavy cutting on brass and steel parts is slower than on the dual-speed machine. The listing names no warranty term, and no outlet I found tested it.
+
+Its place in the lineup is the slow-speed specialist. Buy it if you only buff knives. Skip it if you also want a fast wheel for metal parts.
+
+##P1
+Number one, the JET 8-Inch Industrial Bench Buffer, Variable Speed, 1 HP, Model IBG-8VSB.
+
+This is for most knifemakers and metalworkers who want one machine that does slow and fast and stops safely.
+
+JET gives it a one-horsepower motor in a fully cast body, the most power on this list. The speed is variable from nine hundred to thirty-six hundred RPM. On eight-inch wheels, that runs the rim from about thirty-one feet per second up to about one hundred twenty-six. You can dial in a slow sixty for a blade and turn it up for brass and steel, on the same machine.
+
+The safety feature is the one that matters most. A brake resistor stops the wheels fast. JET says the motor stop brings it from thirty-six hundred RPM to zero in under twenty seconds, so a coasting wheel does not catch you as you reach in. The bearings are sealed and pre-lubricated, it is CSA certified, and it runs on 115 or 230 volts. In the box you get two wheels, four flanges, six spacers and two arbor nuts.
+
+Now, the honest limits. It sits at the flagship tier, the listing names no warranty term, and no outlet I found tested it. It is also heavy and large for a small bench.
+
+Buy it for blades and metal on one machine. Skip it for jewelry.
+
+That's why it's number one.
+
+##FREE
+Here is the free upgrade, and it works with every buffer on this list. The danger is not the polish, it is the catch.
+
+Knifemakers on forums give the same advice again and again. Hold the blade firmly, with the edge trailing away from the wheel's spin, never pointing into it. Work below the centerline of the wheel. Keep the tip clear of the wheel, because a wheel that grabs a tip can throw the knife.
+
+And watch the heat. Touch the steel often, and quench it at the first sign of warmth, so you do not soften the edge.
+
+Wear eye protection and a face shield, and never wear gloves that can wrap into the wheel.
+
+That habit costs nothing, and it decides whether the knife ends up in your hand or across the shop.
+
+##TAIL
+Before you pay, ask one question: what do you buff most, blades or parts? Blades want a slow rim. Parts can take a fast one. No horsepower number on a product page tells you which machine you need.
+
+All seven links are in the description, including the OPAVIOC. Check the wheel diameter and the arbor size on each listing, because replacement wheels must match both. Check whether the speed is fixed, dual or variable. And measure your bench before you buy the JET.
+
+Quick recap. Small parts on a small bench, the XtremepowerUS. Small work with a dial, the VEVOR. Power for metal parts, the Woodskil three-quarter horsepower. Blades and parts on two speeds, the Woodskil dual speed. Blades only, the POWERTEC slow speed. And for most shops, the JET IBG-8VSB.
+
+Prices move fast, so check before you buy. Tell me which one you picked, and whether you buff blades or parts.

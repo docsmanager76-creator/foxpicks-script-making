@@ -1,0 +1,110 @@
+##HOOK
+Search for an automotive circuit tester and you get three different tools wearing one name. One only tells you a wire has power. One feeds power into a part so you can make it run. One reads the voltage as a number. Same name, same page, three different jobs.
+
+Then there's the range. One box in this video prints one hundred volts. Your car runs on twelve. Four Wheel Ask says the number that matters on a modern car is ten megohms of input impedance, and I found it on none of the six listings.
+
+Two more things. The tester I'd steer you away from, though a roundup ranks it Best Overall. And a free two-minute check, before you touch a wire, that stops the tool fooling you.
+
+These are the six best automotive circuit testers, ranked on what the fine print says. Product links are in the description.
+##P6
+Number six, the Lisle 28400 Heavy Duty Circuit Tester.
+
+This is the longest warranty in this video. Lisle's listing states a limited lifetime warranty, and calls it a heavy duty circuit tester for lifetime use. The probe, handle, cord and clamp are all reinforced for extra durability, and the cord carries a strain relief spring at the spot where cords usually break first.
+
+It tests low voltage up to twelve volts, which covers a car, a motorcycle and a trailer harness. The cord is forty-nine inches long. The whole tool is ten and a half inches end to end, and it weighs four point eight ounces. Hold that number, four point eight ounces, because a tester several tiers above this one in this video is far heavier.
+
+Now, the honest limit. Twelve volts is the ceiling. A twenty-four volt truck sits outside what this listing says it tests. The page also doesn't say how much current the tool pulls, so you can't check it against the ten megohm advice from the opening.
+
+It's also a plain tool. There's no screen to read and no mode to set. What you get is a reinforced probe and clamp built for a toolbox.
+
+Buy it for the longest warranty here and a cord with a spring where cords die. Skip it if you work on twenty-four volt trucks or want a number on a screen.
+##P5
+Number five, the WINAMOO 3-48V Automotive Test Light with LED Digital Display.
+
+This is the pick that says it checks your charging system too. WINAMOO says it tests battery voltage and doubles as an alternator check on cars, trucks, SUVs and boats. A digital display reads from three to forty-eight volts at a tenth of a volt, and a red and green light on the circuit board shows polarity, red for positive and green for negative.
+
+The spring wire stretches to ninety-six inches, ending in a large alligator clip, so you can clamp the ground at the battery and walk the probe back to the taillights. The probe is stainless steel and sharp enough to pierce wire insulation, and a protective sleeve is attached so it can't stab you or get lost. The ABS body is eleven inches long, and weighs two hundred grams.
+
+Now the myth I promised. Forty-eight volts looks like a lead. It isn't. Four Wheel Ask describes the field as twelve volt cars and twenty-four volt trucks, so every volt above that is range you'll never touch. You're buying the range you'll use, not the biggest number on the box.
+
+Now, the honest limit. It reads and lights up. It can't hand power to a part, so a dead fan stays dead while you keep guessing.
+
+Buy it for the charging check and a clean readout. Skip it if you need to run a component.
+##P4
+Number four, the KAIWEETS VT501 Smart Automotive Test Light Fuse Tester.
+
+This is the only pick here that chooses its own mode. KAIWEETS says it defaults to a smart mode that senses DC voltage, continuity or resistance automatically, so there's no switch to set. Touch a wire and it works out the job.
+
+It reads from point eight to one hundred volts at a tenth of a volt on a green backlit display, and a buzzer sounds during a continuity check, so you can watch the connector and still hear the answer. The listing says the body is tougher than a plastic test light, with a sharp probe for tight spots under the dash. It's eight and a half inches long and weighs one hundred fifty grams. The box includes a spare battery, a storage pouch and a manual.
+
+That one hundred volts is the myth from number five, paid off. On a car you'll never see it. The low end counts, because it starts reading at point eight volts, well below the three or four volt floor on the other test lights here.
+
+Now, the honest limit. It runs on its own battery, and like number five it only reads. It won't make a part run.
+
+KAIWEETS lists three years of after-sales service.
+
+Buy it for automatic modes and a low starting voltage. Skip it if you want to power a component.
+##VILLAIN
+Before the top three, the tester I promised.
+
+It's the Autel PowerScan Automotive Circuit Tester, the older listing with Power Circuit Probe in the title.
+
+Steel-man it completely. Four Wheel Ask ranks it Best Overall for the most complete feature set: four modes, component activation, a resetting breaker, forty feet of cable. A seller blog says it does what a Power Probe does at half the cost. On paper, that's a lot of tool.
+
+Here's the part that matters. That roundup says six to thirty volts. The listing's title says twelve to twenty-four. The listing prints one model number, and Autel's newer page for the same family prints another. I couldn't find one independent test.
+
+A tester that can't agree with itself is a guess with a cord.
+
+Number one matches the feature set, with a stated three year warranty. Buy this one only if you can confirm the seller is Autel itself, or don't.
+##P3
+Number three, the AWBLIN 4-72V Buzzer Automotive Test Light, Heavy Duty Digital LED Circuit Tester.
+
+This is the only pick here that warns you when you've gone too far. If the voltage passes seventy-two volts, the screen shows O L, the red and green lights flash together, and AWBLIN says to stop the test immediately. Below that it reads from four to seventy-two volts DC, with a buzzer and a light on every test.
+
+It's bidirectional, so you clip to either side and the red or green light tells you which you've found. The spring wire stretches to one hundred forty-one inches, nearly twelve feet, and a guard covers the needle probe. It weighs one hundred seventy grams. AWBLIN says a built-in chip makes it safer than a traditional test light for the car computer. That's the maker's claim, with no impedance figure on the page.
+
+That range makes it the heavy-duty pick. Twenty-four volt trucks fit inside it.
+
+Now, the honest limit. It reads power. It can't give power. When the test says a wire is live and the fan still won't spin, this tool can't say whether the fan or the wire is dead. Hold that thought, because number two fixes it.
+
+The listing states a one year quality assurance.
+
+Buy it for the over-voltage warning and the longest cord of the test lights. Skip it if you need to power parts.
+##P2
+Number two, the Power Probe 3 PP3CSGRN Circuit Tester.
+
+This is the name technicians know. Vehicle Service Pros had a working technician at a Wisconsin shop review the Power Probe III. He was satisfied and praised the time savings, since one tool replaces two or more.
+
+Here's the fix for number three. The title says it supplies power and ground, so you can drive a fan, a pump or a relay from the probe and know whether the part or the wiring is dead. It works on twelve to twenty-four volt DC systems. The listing includes a digital voltmeter, minimum and maximum readings, audible circuit monitoring, battery hookup clips and a twenty foot cord, with a banana jack for an auxiliary ground. This is the green limited edition kit, with a one year limited warranty.
+
+It weighs one point four pounds, more than four times number six.
+
+So why isn't it number one? Now, the honest limit. Vehicle Service Pros' Power Probe IV review says this generation's voltmeter doesn't read to hundredths of a volt. One Garage Journal member says their power probe read a five volt reference as two to three volts, while a meter was accurate. One forum post is a story. A pattern is data. Still, use a real meter for exact numbers.
+
+Buy it for the proven name and real component activation. Skip it if you want the longest cord or the longest warranty.
+##P1
+Number one, the ANCEL PB100 12-24V Power Circuit Probe Tester.
+
+This is the only pick here you can power from the cigarette lighter. ANCEL says it works from that plug or from an alligator clip, so you can skip opening the hood to find a battery. A twenty foot cord and a twenty foot extension give you forty feet in total, which is trailer length.
+
+Four modes cover the work: DC voltage at a tenth of a volt, AC voltage with minimum, maximum and frequency, resistance, and a tone mode. ANCEL says you can apply power or ground to a fan, a blower motor, a fuel pump or a wiper, and a resettable breaker trips if a short pulls too much current. Lights and tones show polarity too. It runs on twelve to twenty-four volt systems and weighs two point seven pounds. The listing states a three year warranty and lifetime technical assistance.
+
+Now, the honest limit. I couldn't find an independent test of the PB100, so every figure here is ANCEL's own, and it's nearly double the weight of number two.
+
+So test it against a battery and a real meter the day it arrives. Do that, and the features, the reach, the lighter plug and the warranty make it the one to start with. Most people want one tool that can check and activate a circuit. That's why it's number one.
+##FREEUPGRADE
+Now the free check, and it takes two minutes before you probe a single wire.
+
+Every tester here has the same weakness. It only tells you what it feels. A Volkswagen service manual warns that an ordinary bulb can damage ignition and fuel injection electronics. And owners warn that a tool pulling too little current can show weak power as healthy.
+
+Here's the habit. Touch the tester to the battery first, then to a known good ground. If it doesn't agree with the battery, the tool is the problem. Then find the circuit in the service information before you touch the wire, and use a meter, not a test light, on anything computer-controlled.
+
+That habit costs nothing, and it decides whether you diagnose a fault or cause one.
+##CLOSER
+Before you pay, ask one question. Does this tool supply power, or only read it? Both are sold as a circuit tester, and no product title answers it.
+##WHERE
+Check the exact model number on the page against the maker's own site, because the villain's two pages disagreed. Confirm the voltage range fits a twelve or twenty-four volt vehicle. And confirm the seller is the maker or an authorized store.
+##RECAP
+Quick recap. The longest warranty, the Lisle 28400. The charging check, the WINAMOO. Automatic modes, the KAIWEETS VT501. The over-voltage warning, the AWBLIN. The name technicians know, the Power Probe 3. And power from the lighter plug, the ANCEL PB100.
+##CTA
+All the product links are in the description, and these prices move fast, so check before you buy. Tell me in the comments which one you picked, and subscribe before you order. And tell me: what's the first circuit you're going to test?
