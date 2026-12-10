@@ -1,0 +1,113 @@
+##HOOK
+A WiFi freeze alarm has one job: warn you the house is getting cold while you are away. To do that, it usually needs a working router, and the router needs power. And the winter storm that freezes your pipes is the same storm that can knock that power out. So you are not really buying a thermometer, you are buying a message that has to arrive. Three things before the countdown. One sensor here has a listing that spells out what happens when the connection dies. One well-known name did not make the six, and I will show you why. And there is a free test that proves your alarm works before you ever leave home. Only one of these six has hands-on testing I could find, from Bob Vila. All the product links are in the description.
+
+##P6
+Number six, the X-Sense SWS0B WiFi Water Leak Detector and Freeze Alarm.
+
+This is the one-spot pick, for the single cabinet or utility corner that worries you most.
+
+It connects straight to a two point four gigahertz network, with no hub or base station to plug in. When the air around it drops below thirty-nine degrees, the app sends you a notification. It also watches for water. Two probes on top catch drips, four underneath catch pooling, and X-Sense says it reacts to water less than half a millimeter deep. Water sets off a one hundred and ten decibel siren as well as the app alert. The body is three inches square, about two thirds of an inch thick, and rated IP sixty-six. One replaceable CR123A battery is listed for up to two years, with a low battery notice. You can share alerts with up to twelve people, which helps when a neighbor holds the spare key.
+
+Hold that siren, because the sensor at number one does not list one at all.
+
+Now, the honest limits. The thirty-nine degree trigger is fixed on the listing, so you cannot ask for an earlier warning. The siren is described for water, not for cold. I found no outlet test of this model and no warranty term on the page.
+
+Buy it if you want one small guard under a sink. Skip it if you need to choose your own alert temperature.
+
+##P5
+Number five, the Kidde 60WLDR-W WiFi Water Leak Detector and Freeze Alarm.
+
+This is the one a tester actually put in a freezer.
+
+Bob Vila did exactly that and reported a quick, loud alert, and their roundup named it the best pick for freeze detection. In the water test, the phone alert arrived in about ten seconds at home and about fifteen seconds away, while the tester measured the siren at ninety-five decibels.
+
+Kidde says it flags freezing conditions at thirty-seven degrees, or when the temperature drops rapidly. That second trigger is useful, because a furnace that quits shows up as a fast fall before it shows up as a freeze. It runs on two included AA batteries, so a power cut does not switch off the sensor itself. It weighs under three ounces, works with Alexa and Google Home, and can notify family members as well as you. The warranty is one year.
+
+Hold the number thirty-seven, because it is closer to freezing than you might want.
+
+Now, the honest limits. Bob Vila found the water contacts sit about half an inch farther apart than on rival detectors. A small puddle on an uneven floor could take longer to trip it. There is no reset button, and your router still has to be alive for the message to leave the house.
+
+Buy it if tested freeze alerts matter most. Skip it if you want to set your own threshold.
+
+##P4
+Number four, the MOCREO H6Lite WiFi Freezer Alarm with two MS2 probe sensors.
+
+This is the pick that tells you when it has gone quiet.
+
+MOCREO's listing covers a loss of power or internet. About twenty-five minutes after the hub goes offline, you get an app alert and an email. Another notice follows when it returns. It is the only listing among these six that spells that out.
+
+Each sensor has a thin external probe rated from minus forty to one hundred fifty-eight degrees. That suits a well house, an unheated mudroom, or the freezer in the garage. The flat cable slips through a door seal. The hub has a ninety decibel buzzer you can mute from the app. It handles up to thirty sensors within two hundred thirty feet, each running on three AAA batteries for up to two years.
+
+The listed accuracy is plus or minus nine tenths of a degree. Others here advertise tighter figures, but if your alert sits at forty-five degrees, that decimal changes nothing, while a message that never arrives changes everything.
+
+Now, the honest limits. This is sold mainly as a freezer thermometer, it does not sense water, and I found no outlet test. The warranty is one year, and the probe is not meant to sit underwater.
+
+Buy it for cold outbuildings and outage notices. Skip it if you want a sensor with no hub.
+
+##VILLAIN
+Before the top three, here is the name I promised.
+
+It's the Ring Flood and Freeze Sensor, the newer version that needs no base station.
+
+Steel-man it completely. People already trust the brand on their front door. There is no wiring, it watches for water, and it alerts below forty degrees, earlier than the Kidde. Reviewed recommended the older Ring Alarm version, a different device that needs a base station.
+
+Here's the part that matters. This newer one connects through a shared network called Sidewalk, which borrows from compatible devices nearby. The listing says that helps it stay connected if your internet drops, then adds three words: coverage may vary. At a remote cabin there may be nothing to borrow, and I found no test that settles it.
+
+It isn't a bad sensor, but it's a promise that depends on who lives next door.
+
+The top three run on a connection you can check yourself.
+
+##P3
+Number three, the Govee H5179 WiFi Thermometer Hygrometer.
+
+This is the simple room sensor, for anyone who wants live numbers and not just an alarm.
+
+It joins your two point four gigahertz network directly, with Bluetooth as a second path when you are close. You choose the temperature and humidity limits, and the app notifies you when a reading leaves them. So you can ask for a warning at fifty degrees, hours before anything is near freezing.
+
+Govee lists a Swiss-made sensor, accurate to about half a degree, reading every two seconds. You get twenty days of history online and can export up to two years, which helps if an insurer ever asks how warm the house was. It runs on three included AA batteries, weighs about four ounces, and hangs from the included lanyard loop. Humidity readings are a bonus in a closed-up house, where damp is the other slow problem.
+
+Now, the honest limits. Alerts arrive through the app only, with no text or email listed. The listing says alert limits are set over Bluetooth, so you have to be standing near it to change them. Battery life is listed at about six months, the shortest here, and I found no outlet test.
+
+Remember app only, because number two adds text messages.
+
+Buy it for an easy single-room monitor. Skip it if your phone often silences app notifications.
+
+##P2
+Number two, the YoLink Temperature and Humidity Sensor Kit, two sensors and a hub.
+
+This is the pick for far corners, like a detached garage, a barn, or a pump house.
+
+The sensors do not use WiFi to reach the hub. They use LoRa, a long-range radio, and YoLink lists up to two thousand thirty-four feet in open air. Only the hub touches your network, by Ethernet cable or two point four gigahertz WiFi. Walls will shorten that range, but it has plenty to spare for a normal property.
+
+Alerts come by push notification, email, or text, with twenty free texts a month. Apple users can let critical alerts through silent mode. Batteries are listed for up to two years. You can add leak, door and power failure sensors to the same hub later, so one system grows with the house. The box holds the hub, two sensors and their AAA batteries.
+
+So why isn't it number one? Because there is a second box to keep powered. If the hub or router goes down, the sensors can read cold all night with no way to tell you. The listed range also stops at fourteen degrees, so it is not for a deep freeze. I found no outlet test of this kit.
+
+Buy it if the cold spot is far from your router. Skip it if you want one device and no hub.
+
+##P1
+Number one, the Temp Stick WiFi Temperature and Humidity Sensor.
+
+This is the pick built to reach you from an empty house.
+
+It connects straight to WiFi with no hub, and it sends text, email and app alerts. The maker says texts are unlimited and there is no subscription. That matters at three in the morning, when a text gets noticed and an app badge often does not.
+
+You can set several thresholds, so fifty degrees sends a heads-up and forty sounds like an emergency. It lists a range from minus forty to one hundred forty degrees, which covers an unheated cabin in a hard winter. Two AA batteries are listed for one to two years. Up to ten people can get alerts. There is an anti-false-alarm delay, daily, weekly or monthly email reports, and Alexa and IFTTT support. It is made in the United States and weighs about three ounces. If WiFi drops, it keeps recording and uploads up to a month of readings when it reconnects.
+
+Now, the honest limits. Stored readings are not a warning, and this version does not list a power outage alert. The maker sells a Plus Power model that does. It also lists no siren, and it needs your own two point four gigahertz network, not a campground's.
+
+Still, direct connection, unlimited texts, wide range and no fee make it the strongest all-round answer. That's why it's number one.
+
+##FREE
+Now the part that costs nothing: test the whole chain before you leave.
+
+Set the alert at fifty degrees, put the sensor in the fridge, and time how long the message takes. If yours has a fixed trigger, give it a short visit to the freezer in a sealed bag. Then unplug your router, wait, and find out what tells you, if anything does. Put the modem and router on a battery backup.
+
+Next, read your insurance policy. This Old House warns that a burst pipe claim can be denied if the house was not kept warm enough. It quotes an insurer who advises sixty-five degrees while you are away. Open the cabinet doors under sinks, and give one neighbor a key.
+
+##TAIL
+Here is the whole list by job. One risky cabinet, the X-Sense. A freeze alert someone tested, the Kidde. Cold outbuildings and a notice when the hub goes dark, the MOCREO. Easy live readings in one room, the Govee. Far-off buildings, the YoLink kit. And text alerts from an empty house, the Temp Stick.
+
+No sensor on this list heats anything, it only buys you time, and time is useful when somebody can act on it. So decide now who drives over, who has the key, and where the water shutoff is. Write those three things down and share them with that person before the first hard freeze.
+
+Every product link is in the description. Tell me in the comments what you are trying to protect, a cabin, a rental or your own basement, and how cold it gets there. Thanks for watching, and I will see you in the next one.
