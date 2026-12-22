@@ -79,7 +79,7 @@ Number one, the DeWalt DW0892G Green Laser Line Detector.
 
 This is the green line pick for DeWalt. It detects green laser lines indoors and out. DeWalt includes the pieces you need to start: a nine volt battery and a heavy duty quick release clamp for a grade rod.
 
-A backlit LCD shows where the line sits, and the audible signal has adjustable volume, so you can set it for a quiet room or a loud site. Magnets on top hold it to ceiling track or steel studs. It switches off after five idle minutes. It weighs about one pound, and DeWalt covers it with a three year limited warranty, plus one year of free service on its Canadian page. Own a red DeWalt line laser instead? Look at the DW0892, the red version, with wide and narrow accuracy settings.
+A backlit LCD shows where the line sits, and the audible signal has adjustable volume for a quiet room or a loud site. Magnets on top hold it to ceiling track or steel studs. It switches off after five idle minutes. It weighs about one pound, and DeWalt covers it with a three year limited warranty, plus one year of free service on its Canadian page. Own a red DeWalt line laser instead? Look at the DW0892, the red version, with wide and narrow accuracy settings.
 
 Now, the honest limit, and it's the first promise from the opening. The listing's bullet says up to three hundred thirty feet radius. Its description says one hundred sixty five. DeWalt's Canadian page repeats the bigger one. Plan around one hundred sixty five and treat anything beyond that as a bonus, and remember it's green only.
 
