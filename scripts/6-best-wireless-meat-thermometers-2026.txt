@@ -1,0 +1,131 @@
+##HOOK
+Ten feet. That's how close America's Test Kitchen was when some Bluetooth meat thermometers lost the signal. Two of the boxes in this video promise three thousand.
+
+Both numbers can be honest. The big one usually comes from an open field with nothing in the way, while yours has to get out of a steel smoker, through a wall, and over to the couch.
+
+So I'll show you which of these are built for that trip, and the catch in the one that reaches your phone from anywhere. I'll explain why accuracy is the wrong number to shop by. I'll name a famous probe that testers like and still warn you about. And there's a free test to run before you trust any of them with a brisket.
+
+These are the six best wireless meat thermometers of 2026. All the product links are in the description.
+
+##P6
+Number six, the TempPro TP972 Twin TempSpike Plus 600-Foot Wireless Meat Thermometer.
+This is the simple pick for two meats at once. The two probes are color-coded, so you can tell the chicken from the pork at a glance, and the booster they charge in has a backlit screen that shows both temperatures without the app.
+
+TempPro claims 600 feet over Bluetooth 5.2, and its own page warns that walls and a smoker lid will cut that. Remember the ten feet from the opening. If your phone drops out here, the screen by the grill still works.
+
+The company says each probe runs at least 36 hours, and 15 minutes of charging buys two. AmazingRibs ran the Twin TempSpike Plus, sold then under the ThermoPro name, until it quit at about 34 hours, and gave it a Gold Medal. The probes are IP67, dishwasher safe, and the ceramic end takes 1,050 degrees. Register it, and the warranty runs three years.
+
+Now, the honest limit. It's Bluetooth only, so you can't check it from the grocery store. And AmazingRibs lists a minimum depth of two and a half inches, which rules out small cuts. Hold that number, because a flagship higher up needs even more.
+
+The app adds custom alerts and USDA targets, and a USB-C cable is included.
+
+Buy it for two meats and a screen you can glance at. Skip it if you leave the house mid-cook.
+
+##P5
+Number five, the ThermoMaven G1 Smart Wireless Meat Thermometer.
+This is the most affordable way here to cook without your phone. The base has a screen and controls, so you set the target right on it.
+
+The probe reaches that base over Sub-1G radio instead of Bluetooth. Metal cooker walls choke Bluetooth, while a lower frequency carries farther on less power. ThermoMaven claims 3,000 feet in the open and 700 with things in the way. Shop by the second number.
+
+Now, the myth I promised. This box says plus or minus half a degree, and that sounds like a reason to buy. But AmazingRibs put a group of wireless probes in a calibrated dry well, and all of them landed within one or two degrees. This model wasn't in that group, so the half degree is the maker's word, but the lesson holds. A perfect reading that never reaches you is worth nothing.
+
+The probe carries five sensors for the meat and one for the air, takes 221 degrees inside and 752 outside, and it's dishwasher safe.
+
+Now, the honest limit. You get one probe, and I couldn't find a published battery life or a major test kitchen review.
+
+There's still a free app over Wi-Fi, and the warranty is one year, or 18 months if you activate within 30 days.
+
+Buy it for one roast and no phone. Skip it if you cook two things at once.
+
+##P4
+Number four, the GoveeLife H5192 2-Probe Wireless Meat Thermometer.
+This is the pick for people who forget to charge things. GoveeLife says the probes fill up in 25 minutes and then run for 48 hours. Start charging when you light the grill, and you're ready when it's hot.
+
+Each of the two probes reads the meat and the air around it, and the magnetic base has an LCD screen that refreshes every two seconds. It connects over Wi-Fi, or up to 500 feet over Bluetooth by the maker's claim. The Wi-Fi side needs a 2.4 gigahertz network. The app has 28 temperature settings based on USDA guidance, plus an estimate of when dinner is done. Coverage is 18 months.
+
+Tom's Guide chose the four-probe version of this thermometer as its best multi-probe pick, and found the presets great for steak.
+
+Now, the honest limit, and it comes from that same review. Their chicken came out a little undercooked on the preset. So for poultry, ignore the preset and cook to 165 degrees. The maker's accuracy claim is also looser, at plus or minus 1.8 degrees, and the air sensor tops out at 572.
+
+So why isn't it number one? A thermometer's first job is chicken you don't have to worry about.
+
+The base does show both readings without your phone.
+
+Buy it for steaks, roasts and last-minute cooks. Skip it if you rely on presets for poultry.
+
+##VILLAIN
+Before the top three, the promise I made. It's the MEATER Plus.
+
+Steel-man it completely. Its maker quotes Food & Wine calling it the best wireless meat thermometer. AmazingRibs puts Meater's app among the two friendliest it has used. Five minutes of charging buys two hours, and America's Test Kitchen found its temperatures accurate, too.
+
+Here's the part that matters. That same test kitchen only recommends it with reservations. The charging block is the transmitter, so it has to stay near the probe and near your phone. The range was fairly limited, and it didn't always reconnect by itself. There's no screen either. American Meathead calls it great for porch cooks and dangerous for overnight ones.
+
+Picture three in the morning, a brisket, and a blank app.
+
+A remote thermometer that keeps you close is just a thermometer with extra steps. For short porch cooks, it's fine. For anything longer, take number five or number one.
+
+##P3
+Number three, the Inkbird INT-14-BW 4-Probe Wi-Fi Wireless Meat Thermometer.
+This is the pick for a full smoker. You get four probes, and a backlit screen about four inches wide shows all four temperatures at once. Turkey, brisket and ribs, one glance.
+
+It connects three ways. Wi-Fi has no distance limit as long as your network holds, and Bluetooth 5.4 is listed at 300 feet. There's also a mode with no phone at all, where the base saves 30 minutes of cooking data. The app adds 28 USDA menus, graphs and alarms.
+
+Inkbird claims plus or minus 1.8 degrees, and it lets you correct each reading by up to 12.6 degrees either way. So drop a probe in ice water, see how far it sits from 32, and fix it yourself. The probes are IP67 and read food up to 212 degrees and air up to 572.
+
+Now, the honest limit. Inkbird lists 25 hours per charge, the shortest claim here. The base is plastic and can't go above 176 degrees, so keep it off the lid. I also found no independent test of this model. Outdoor Life lost an older four-probe Inkbird at about 120 feet.
+
+So why isn't it number one? Most dinners don't need four probes.
+
+At a pound and three quarters, the base stays put on a side table.
+
+Buy it for holidays and big barbecues. Skip it if you cook one roast at a time.
+
+##P2
+Number two, the Typhur Sync Gold WT05 2-Probe Wireless Meat Thermometer.
+This is the one with the strongest test behind it. AmazingRibs checked the two-probe Sync Gold at 135, 160 and 205 degrees, and its averages landed within half a degree every time. They also found the app easy to use.
+
+The base sets targets without a phone, and Sub-1G radio carries the signal up to 3,000 feet in the open, by Typhur's claim, before Wi-Fi takes it to your phone. Each of the two probes has five sensors in the meat and one in the handle, which survives 932 degrees. Two minutes of charging buys two hours, they're dishwasher safe, and the warranty is 18 months.
+
+Battery is where the claim and the test split. That review quotes Typhur at 50 hours, and its own testing pointed to a bit over 30. That still covers an overnight brisket.
+
+Now, the honest limit. Remember the two and a half inches at number six? This probe needs 2.9, or the electronics can overheat. It's made for roasts, not thin chops, and the base has to stay out of the rain.
+
+So why isn't it number one? It's the flagship tier, and most people are cooking one thing on a Tuesday.
+
+The base also stores and charges both probes.
+
+Buy it for long smokes and proven accuracy. Skip it if you mostly cook thin cuts.
+
+##P1
+Number one, the CHEF iQ Sense CQ60 Smart Wireless Meat Thermometer.
+Tom's Guide tested an earlier version and still names the iQ Sense its best overall. Their reviewer cooked chicken, sausages and a Christmas turkey, with voice alerts telling her when to flip, rest or reposition the probe.
+
+That's why it fits most kitchens. It doesn't just report a number, it tells you what to do next. The app has hundreds of presets, and the hub has its own speaker, so you hear alerts without your phone.
+
+The probe is 4.75 inches long and under a fifth of an inch thick, with four sensors for the meat and one for the air. It handles 1,000 degrees outside, and it's dishwasher safe. CHEF iQ claims up to 50 hours per charge, and the listing shows a three year warranty.
+
+Now, the honest limit, and it's the catch from the opening. The range is unlimited only after the hub. Tom's Guide says to keep that hub close to the probe, because it passes the signal to your Wi-Fi. Their hub ran about 20 hours, so charge it before an overnight smoke. There's no screen, and this version has one probe.
+
+The hub pairs with up to three probes, so you can add more later.
+
+For guidance, Wi-Fi and three years of cover, it's the one to start with. Hub by the grill, then go sit down. That's why it's number one.
+
+##FREEUPGRADE
+Now the free test, and it takes ten minutes.
+
+Do it before you light anything. Push the probe into a big potato, shut it in your cold smoker, and put the base where it'll really sit. Then walk to the couch, the bedroom, and the far end of the yard.
+
+If the reading freezes, move the base closer to the cooker and try again. You want to find the dead spot today, with a potato, not on Saturday with a brisket.
+
+Then check the depth. America's Test Kitchen says most of these probes need two to three inches of food around them, because the sensors inside can burn out. On a steak, go in from the side.
+
+That test costs you a potato, and it can save the whole dinner.
+
+##TAIL
+Before you pay, ask one question. What's standing between your grill and your chair? Count the walls. No product page can answer that, because its number came from an empty field.
+
+All six are linked below. Check the probe count before you order, since most of these come in several sets.
+
+Quick recap. Two meats and a simple screen, the TempPro TP972. One roast and no phone, the ThermoMaven G1. You always forget to charge, the GoveeLife H5192. A full smoker, the Inkbird INT-14-BW. Long smokes and proven accuracy, the Typhur Sync Gold. And the best fit for most kitchens, the CHEF iQ Sense.
+
+Prices move fast, so check before you buy. Then tell me which one you picked, and how many feet you got before yours lost the signal. If enough of you answer, we'll have a better range chart than any box.
