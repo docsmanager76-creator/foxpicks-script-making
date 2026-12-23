@@ -1,0 +1,123 @@
+##HOOK
+Three point two minutes. That's how long one battery backup in this countdown lasts at its full rated load, going by the maker's own numbers. Drop the load to a hundred watts, and the same box runs for twenty-three.
+
+The big number on the front is neither of those, because it's a VA rating, and it won't tell you how many minutes you get. I'll name that unit partway through.
+
+Two more things. One feature can decide whether a gaming computer rides through an outage or shuts off, and only two of these six have it. There's also a premium backup I left off, even though it has that exact feature. And at the end, a free test shows how long your own gear will last.
+
+These are the six best UPS battery backups for home. All the product links are in the description.
+
+##P6
+Number six, the APC Back-UPS BE425M 425VA Battery Backup.
+
+This is the one for keeping your Wi-Fi alive. It carries up to 255 watts, and How-To Geek named it their budget pick. They say it runs small devices for more than an hour at a hundred watts, but APC's own listing says up to fifteen minutes, so plan on fifteen. A lighter load stretches that a long way. APC's chart, as published by UPS Runtime, shows about three and a half hours at ten watts.
+
+You get six outlets, four with battery backup plus surge protection and two with surge only. It weighs under six pounds, measures about ten inches wide, and mounts on a wall. The switch to battery takes six to ten milliseconds, which APC says most devices won't notice, and a full recharge takes eight hours. A quick mute stops the alarm from waking the house.
+
+Now, the honest limit. APC's own product page says the battery is not user replaceable. When it wears out you replace the whole unit, and number five fixes exactly that. Its surge rating of 180 joules is also the lowest figure I found here.
+
+The warranty runs three years, and a built-in indicator warns you if the wall outlet itself is wired wrong.
+
+Buy it for a router, a modem, and a cordless phone base. Skip it if you're protecting a desktop computer, because 255 watts disappears quickly.
+
+##P5
+Number five, the APC Back-UPS BE600M1 600VA Battery Backup.
+
+This is the everyday desk pick, and it's the unit from the opening. APC lists twenty-three minutes at a hundred watts, and at its 330-watt limit that falls to three point two.
+
+So here's the myth. A bigger VA number does not mean a longer backup, because VA only describes how much gear the box can carry. Your minutes come from the battery inside and the watts you plug into it. You're buying a carrying limit, not a clock.
+
+TechRadar picked it as best for home use. Five of the seven outlets have battery backup, two are surge only, and surge protection is rated at 490 joules against 180 on number six. A USB port keeps a phone charging during the outage. It weighs seven and a half pounds, and it sits on the floor or hangs on a wall.
+
+Now, the honest limit. There's no screen, so you can't see how many minutes are left, and TechRadar lists a slow ten-hour recharge. Some owners also mention beeping and a high-pitched noise.
+
+The battery is the good news. APC says it lasts three to five years, and then you swap in a cartridge called the APCRBC154. Number six can't offer that.
+
+Buy it for a laptop, a monitor, and your internet gear on one desk. Skip it if you want to see the remaining runtime at a glance.
+
+##P4
+Number four, the CyberPower EC850LCD 850VA Battery Backup.
+
+This is the pick for a desk with too many plugs. It has twelve outlets, six with battery backup and six with surge protection only, and it carries 510 watts against 330 on number five. CyberPower estimates eight minutes at half load and 2.4 at full load.
+
+The screen shows the estimated runtime left, so you aren't guessing. Three of the surge outlets are ECO controlled. When your computer sleeps, the unit cuts power to whatever is plugged into them, like speakers or a printer, as long as it's connected by USB. The body is only about three inches tall, weighs 7.7 pounds, and has keyhole slots for mounting. Surge protection is rated at 526 joules.
+
+Now, the honest limit. On battery it puts out a simulated sine wave, a rougher copy of wall power, so this one doesn't have the feature from the opening. Hold that, because number three doesn't list it either.
+
+So why isn't it number one? That wave is the main reason, and the listing doesn't mention automatic voltage regulation either. Some owners also report loud beeping.
+
+The warranty is a strong one, though, because CyberPower covers it for three years and includes the battery, which is the part that wears out first.
+
+Buy it for a home office with a lot of small gear. Skip it if you're protecting a gaming computer.
+
+##VILLAIN
+Before the top three, the premium backup I left off. It's the APC Smart-UPS SMC1500C.
+
+Steel-man it completely, because it's a serious machine. It makes a pure sine wave, the feature I promised you, and it corrects high and low voltage without draining the battery. You can even check on it remotely through a web portal. For a small office, that's a sensible list.
+
+Here's the part that matters. APC's own listing says it's for servers, storage and network closets. It weighs forty-four pounds, and the warranty is two years, when every pick here gets at least three on the unit. Remote monitoring is listed as a six-month trial on newer units. And it carries 900 watts, a hundred less than my number one.
+
+A server room backup in a living room is still a server room backup. It isn't a bad machine, but it's built for a closet most homes don't have. Number one gives you a pure sine wave too.
+
+##P3
+Number three, the APC Back-UPS Pro BX1500M 1500VA Battery Backup.
+
+This is the pick for your internet and TV corner. It's the only one here that lists protection for the coaxial cable and the network line, as well as the power. APC lists up to sixty-eight minutes at a hundred watts, close to three times what number five manages. Push it to its full 900 watts, though, and the maker's chart drops to about 2.8 minutes. Same myth, bigger box.
+
+You get ten outlets, five with battery backup and five with surge only. Automatic voltage regulation fixes high and low voltage without touching the battery, and a screen shows load, charge and estimated runtime. Surge protection is rated at 789 joules, and a recharge takes eight hours.
+
+Now, the honest limit. The listing calls it active PFC compatible, meaning it should suit modern computers. But on that same page, APC's comparison chart lists PFC computers only under its Sinewave models, and this isn't one. When a brand disagrees with itself, believe the cautious version.
+
+So why isn't it number one? That, plus the battery is covered for just one year while the unit gets three. It also weighs over twenty-four pounds.
+
+The battery is replaceable, at least, with a cartridge called the APCRBC124.
+
+Buy it for a router, a television, and a home office through a longer outage. Skip it if a gaming computer is the main thing you're protecting.
+
+##P2
+Number two, the GOLDENMATE 1000VA 800W Lithium UPS Battery Backup.
+
+This is the pick for somebody who never wants to change a battery. It uses lithium iron phosphate instead of lead-acid, and the company claims more than ten years and five thousand charge cycles. That's a claim, not a test.
+
+The runtime has been tested, though. GamingTrend ran a gaming desktop and two monitors on it, pulling about 435 watts, and it lasted about twenty-eight minutes. That's the only hands-on runtime I found for any of these six.
+
+It makes a pure sine wave, so the feature from the opening finally shows up. All eight outlets have battery backup and surge protection, which means there's no wrong side to plug into. It carries 800 watts and weighs about twelve pounds, half as much as number three, and a color screen shows live status.
+
+Now, the honest limit. The company promises ten years, but GamingTrend points out that the warranty is five, and some owners say theirs didn't last one. A cooling fan also kicks in under heavy use, rated below fifty decibels, and a recharge takes ten hours.
+
+So why isn't it number one? The listing doesn't mention automatic voltage regulation, and number one carries two hundred more watts. Five years is still the longest warranty here, though.
+
+Buy it for long runtime under a heavy load. Skip it if you need more than 800 watts.
+
+##P1
+Number one, the CyberPower CP1500PFCLCD 1500VA Sine Wave Battery Backup.
+
+This is the one that covers almost any home setup. It carries 1,000 watts, the most here, and it makes a pure sine wave. CyberPower built it for computers with active PFC power supplies, so if you own a gaming desktop, that's the match you want.
+
+It has twelve outlets, six with battery backup and six with surge only, plus a Type-A and a Type-C port for phones. The color screen tilts up for reading under a desk. Automatic voltage regulation handles small dips without using the battery, and free software lets your computer monitor the unit. CyberPower lists a four-millisecond switch to battery, the fastest figure I found for these six.
+
+Now, the honest limit, and it's the number from the opening. At full load CyberPower estimates 2.5 minutes, even less than the 3.2 on number five, and at half load it's ten. Number two runs longer. These are also the maker's numbers, because I couldn't find a proper lab test of this unit. It also weighs almost twenty-five pounds.
+
+What settles it is ownership. The three-year warranty includes the battery, and when that battery wears out, you swap in the RB1290X2 cartridge and keep going.
+
+For the highest wattage, clean power, and a battery that's both covered and replaceable, it's the one to start with. Plug in less, and it lasts longer. That's why it's number one.
+
+##FREEUPGRADE
+Now the free upgrade, and it takes about ten minutes.
+
+Look at the back of your backup first, because on most of these only some outlets have a battery behind them. Put the modem, router, computer and one monitor there, and move the printer and speakers to the surge side. Keep anything with a motor off it, like a fridge or a pump.
+
+Then test it. Save your work, switch off the breaker for that outlet, and start a timer while you watch what stays on. Shut the computer down properly before the battery gets low, then turn the breaker back on.
+
+Do that twice a year. Batteries fade quietly, and you'd rather find out on a Sunday afternoon than in a storm.
+
+It costs nothing, and now you know your own number.
+
+##TAIL
+Before you pay, ask one question. How many watts am I really going to plug in? The VA on the box can't answer that, and your watts decide your minutes.
+
+Then check the listing for two things: how many outlets have battery backup, and whether the warranty covers the battery.
+
+Quick recap. For keeping your Wi-Fi alive, it's the APC BE425M. For the everyday desk, the APC BE600M1. For a desk with too many plugs, the CyberPower EC850LCD. For your internet and TV corner, the APC BX1500M. For never changing a battery, the GOLDENMATE. And for almost any home setup, the CyberPower CP1500PFCLCD.
+
+Every link is in the description, and listings change fast, so check before you buy. Then tell me in the comments which one you picked, and how long your last power outage lasted. If enough of you answer, we'll find out how many minutes a normal home really needs.
