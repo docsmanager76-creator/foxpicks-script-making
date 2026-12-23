@@ -1,0 +1,117 @@
+##HOOK
+The National Institute of Standards and Technology modeled a running generator 15 feet from a house with its windows open. Fifteen feet was not far enough to keep carbon monoxide out. Now look at the cords sold to connect a generator to your home. Plenty of them are only 10 or 15 feet long.
+
+These are the six best generator cords for home backup in 2026, judged on plug, wire and reach. I will kill the myth that a longer cord wastes your power. I will name a cord the government says you should never use, though sellers still list it. And I will give you a free check to run before the storm, not during it. Bob Vila tested one of these six. I found no independent test of the other five, and I will say so. All the product links are in the description.
+
+##P6
+Number six, the Champion 48034 25-Foot 30-Amp Fan-Style Generator Extension Cord.
+This is the only pick here with an independent test behind it. Bob Vila named it best for generators in a hands-on roundup of extension cords. The team left it in a deep freezer for 24 hours, and it stayed flexible. Then they drove a pickup over it about half a dozen times, and the jacket showed no abrasion. Hold on to that, because every pick above it asks you to trust the maker.
+
+It needs no wiring at your house. One end locks into a three prong L5-30 outlet on the generator, and the other fans out into three ordinary 15 amp household outlets. So the fridge, the router and a lamp can share one cord. The wire is 10 gauge, rated for 30 amps and 3,750 watts, and the whole thing weighs just under eight pounds. Dust covers keep the unused outlets clean, and Champion adds a one year warranty with lifetime technical support.
+
+Now, the honest limit. It only fits an L5-30 outlet. If your generator has the four prong version, this plug will not go in. And all three outlets share that same 3,750 watts.
+
+The yellow jacket is easy to spot, too.
+
+Buy it for a home with no inlet box and a few things to keep alive. Skip it if you want to feed your electrical panel.
+
+##P5
+Number five, the Champion 100395 25-Foot 30-Amp Generator Power Cord.
+This is the simplest way into a house that already has an inlet box. Four prongs lock into the generator's L14-30 outlet, and the other end locks onto the matching inlet on your wall. From there, a transfer switch feeds the circuits you choose, and no cords run through the kitchen.
+
+The wire is 10 gauge, rated for 30 amps and up to 7,500 watts. At 6.8 pounds, it is the lightest cord on this list. The jacket is weather resistant SJTW, and Champion says it stays flexible in extreme heat and cold. The warranty runs one year.
+
+Now, the myth I promised. People buy short because they think a longer cord wastes power. On 10 gauge copper, pulling 24 amps at 240 volts, 25 feet of cord loses about one and a half volts, and 50 feet loses about three. That is my math, not a lab test, but doubling the cord costs you less than one percent more. You're not losing power, you're buying distance.
+
+Now, the honest limit. Federal safety advice is at least 20 feet from the house, so a 25 foot cord leaves five to spare. The drop from the inlet can swallow that, and the listing shows no UL or ETL mark.
+
+Buy it for a short, straight run to an existing inlet. Skip it if your generator has to sit around a corner.
+
+##P4
+Number four, the WEN PC1420F 25-Foot Flattened Under-Door Generator Extension Cord Splitter.
+This is the flat one, made to slip under a door or through a window. WEN flattened it to pass through narrow spaces, and the low profile is less of a trip hazard.
+
+It locks into a four prong L14-30 outlet and splits into four household outlets, each rated for 20 amps. That is one more outlet than number six, and the total rating doubles to 7,500 watts. Inside are four 10 gauge wires. The outer jacket is STW, a heavier duty type than the SJTW on number five, and WEN rates it for outdoor use in hot and cold weather. It is cETLus certified, it weighs a little over ten pounds, and dust covers are included. The warranty runs two years, the longest published here.
+
+Now, the honest limit. Flat is not sealed. NIST names a door or window left open for a cord as one of the ways carbon monoxide gets inside. So close the gap as far as you can, and keep a working alarm in that room. I found no independent test, either.
+
+So why isn't it number one? Because it still brings the cord indoors, and an inlet box does not.
+
+The bright yellow does help you see it.
+
+Buy it for a rental, or any home where you can't add an inlet. Skip it if you already have one.
+
+##VILLAIN
+Before the top three, the cord I promised to name: the male-to-male cord, better known as the suicide cord.
+
+Steel-man it completely. It has a plug on both ends. One goes in the generator, the other goes in a wall outlet, and the house lights up with no inlet box, no electrician and no transfer switch.
+
+Here's the part that matters. Once one end is live, the bare prongs on the other end are live too. In March 2026, the Consumer Product Safety Commission had listings pulled from Walmart, eBay and AliExpress, and said these cords should never be used under any circumstances. Family Handyman adds that the power can flow back to the grid and kill a line worker.
+
+A plug you can be electrocuted by is not a shortcut. It's a trap with a handle.
+
+If you want to power the panel, number two is the proper way in. If you own one of these, throw it out.
+
+##P3
+Number three, the Conntek 1450SS2-25 25-Foot 50-Amp Generator Cord.
+This is the big generator pick, and the only 50 amp cord on the list. If your machine has a 14-50 outlet, the kind that looks like a range plug, a 30 amp cord leaves capacity sitting in the driveway. This one is rated for 12,500 watts, against 7,500 at most for the 30 amp cords here.
+
+Three of the wires are thick 6 gauge copper and the fourth is 8 gauge, all inside a heavy duty STW jacket. The generator end is a straight blade plug, and the house end is a locking CS6364 connector, which twists onto a 50 amp inlet. Conntek lists the cord as UL Listed, water resistant and built for all weather, and backs it with a one year limited warranty.
+
+Now, the honest limit. It weighs 18 and a half pounds, so dragging it across a wet yard is a chore. I found no independent test of it either. Practice that locking connection in daylight, with the generator off.
+
+So why isn't it number one? It needs a 50 amp outlet and a 50 amp inlet, so it is wasted on a smaller setup.
+
+Conntek also says to unplug it after use and keep the connections dry, which is good advice for every cord here.
+
+Buy it for a large generator feeding a 50 amp inlet. Skip it if your outlet has a round locking face.
+
+##P2
+Number two, the RVINGPRO 30-Amp 25-Foot Generator Cord and Pre-Drilled Power Inlet Box Kit.
+This is the complete kit, with both halves of the connection in one box. The cord locks into your generator, and the inlet box mounts on your outside wall. The plugs already match, so there is no guessing.
+
+The box is the clever part, with four pre-drilled openings, on the left, right, bottom and rear, so the wiring can leave whichever way suits your wall. A weatherproof cap closes over the inlet when you are not using it, and a green light tells you when power is flowing. The cord is 25 feet of 10 gauge pure copper, rated for 30 amps and 7,500 watts. RVINGPRO says both the cord and the box are ETL listed, and a storage bag and cable tie are included.
+
+Remember the weight of number three? This whole kit, box and all, comes in under 12 pounds.
+
+Now, the honest limit. This Old House is clear that a licensed electrician should install the transfer switch or interlock behind it. The listing names no warranty length, and I found no independent test.
+
+So why isn't it number one? The cord is still 25 feet, and you know what that leaves you.
+
+Still, you only wire the box once.
+
+Buy it for a house starting from nothing. Skip it if there is already an inlet on your wall.
+
+##P1
+Number one, the PlugSaf PS-50L14-30 50-Foot 30-Amp Generator Cord.
+This is the only pick here that clears 20 feet with real room to spare. Go back to the opening. Fifteen feet was not far enough in that NIST model, and the agency said you may need as much as 25. A 25 foot cord cannot reach that and still drop to the ground, but this one can.
+
+It locks into the four prong L14-30 outlet and onto a matching 30 amp inlet. The wire is 10 gauge pure copper, rated for 7,500 watts, in the heavier STW jacket. PlugSaf lists it as ETL certified, claims an IP65 waterproof rating, and says it handles cold down to minus 40. Strain relief protects both ends, and a strap keeps the coil tidy.
+
+And the power you lose for all that distance? About three volts out of 240, by the math from number five.
+
+Now, the honest limit. It weighs just over 14 pounds, about twice what number five does, and it is more cord than you need for a short run. I found no independent test, so treat the waterproof and cold figures as the maker's claims. I could not confirm a warranty length either.
+
+Distance also means less engine noise at your bedroom window.
+
+For a home with a 30 amp inlet, it's the one to start with. Distance is the feature. That's why it's number one.
+
+##FREEUPGRADE
+Now the part nobody mentions, and it belongs on a dry afternoon, before you need it.
+
+The enemy is finding out in the dark that your cord comes up short, so walk the route with a tape measure. Start at the inlet or the window, go down to the ground, and keep going to a spot at least 20 feet from the house. Mark that spot, and plan to point the exhaust away from every door, window and vent.
+
+Then uncoil the whole cord, run your hands along it, and look for cracks, bent prongs or melted plastic. If you find any damage, throw the cord out.
+
+Last, press the test button on your carbon monoxide alarm.
+
+That habit costs nothing, and it decides where your generator sits when it matters.
+
+##TAIL
+Before you pay, ask one question. What shape is the outlet on my generator? Three prongs, four prongs or a big straight blade plug, and only one of them fits. No product page can see your generator, so take a photo and match it.
+
+Check the length on the listing too, because the same page often sells several, and the short ones are the ones that put the engine near your window.
+
+Quick recap. No inlet box, and a test behind it, the Champion 48034. The simplest cord for an existing inlet, the Champion 100395. Under a door, the WEN PC1420F. A big 50 amp generator, the Conntek 1450SS2-25. Starting from nothing, the RVINGPRO kit. And real distance from the house, the PlugSaf 50 foot.
+
+Every link is in the description, and prices move fast, so check before you buy. Then tell me in the comments which outlet your generator has, and how many feet it sits from your nearest window.
