@@ -49,5 +49,6 @@ User (২০২৬-১২-২৪): *"ei 4ta loop hisabe ashbe… shudu ei 4ta ex
 | 3 | ২০২৬-১২-২৪ | [Radon Detectors for Home](scripts/6-best-radon-detectors-for-home-2026.txt) | G2 (foam cannon-এর সাথে একই সময়ে লেখা, তাই G2 দুইবার) | feature callback প্রতিটা পিকে: approved list-এ আছে কি নেই; ১৮ বনাম ৩০ counts #4 → #2; ৬ পিক, দামের কথা নেই | — |
 | 4 | ২০২৬-১২-২৫ | [Whole House Humidifiers](scripts/6-best-whole-house-humidifiers-2026.txt) | G3 | দিনে কত গ্যালন, একই মাপ #6 → #5 → #4 → villain → #3 → #2 → #1; গড় বাক্য ১৩.০ (BASE ১০.৭); "কেউ test করেনি" ছয়বার নয়, একবার | — |
 | 5 | ২০২৬-১২-২৫ | [Composting Toilets](scripts/6-best-composting-toilets-2026.txt) | G4 | প্রতি পিকে একই মাপ (খালি করার আগে কতবার) #6 → #1; প্রতিটা পিকে আলাদা honest limit; "lineup-এ এর জায়গা" লাইনটা আর নেই | — |
+| 6 | ২০২৬-১২-২৫ | [Water Filter Systems for Home](scripts/6-best-water-filter-systems-for-home-2026.txt) | G4 (composting toilets-এর সাথে একই সময়ে লেখা, তাই G4 দুইবার) | প্রতি পিকে আলাদা role line; #2-এ আলাদা honest limit block; hook-এর ধাঁধা free upgrade-এ শোধ; arsenic-এর callback #6 → #4 → villain → #2 → #1 | — |
 
 **পরেরটা: G1**
