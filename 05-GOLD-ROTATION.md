@@ -53,5 +53,6 @@ User (২০২৬-১২-২৪): *"ei 4ta loop hisabe ashbe… shudu ei 4ta ex
 | 7 | ২০২৬-১২-২৫ | [Shower Filters](scripts/6-best-shower-filters-2026.txt) | G1 | গ্যালনের হিসাব ১০ মিনিটের গোসলে বদলানো, callback #6 → #4 → villain → #2 → #1; চারটা পিকে বাইরের lab-এর ফল (BASE-এ প্রায় শুধু #1-এ) | — |
 | 8 | ২০২৬-১২-২৬ | [Wood Stove Fans](scripts/6-best-wood-stove-fans-2026.txt) | G2 | একটাই মাপ (fan চালু হতে stove top কত গরম লাগে) ছয় পিক আর villain-এ ফেরে, তারপর free test আর comment প্রশ্ন হয়; ৬ পিক, দামের কথা নেই | — |
 | 9 | ২০২৬-১২-২৭ | [Tri Fuel Generators](scripts/6-best-tri-fuel-generators-for-home-backup-2026.txt) | G3 | প্রতি পিকে natural gas running watt, গড় বাক্য 14.1 (BASE 10.7), প্রতিটা পিকের আলাদা role line, "কেউ test করেনি" লাইন বারবার নেই | — |
+| 10 | ২০২৬-১২-২৮ | [Drywall Banjo Taping Tools](scripts/6-best-drywall-banjo-taping-tools-2026.txt) | G4 | প্রতি পিকে একই তিন ভাগের রায় (cut · corners · cleanup), একই ক্রমে hook থেকে tail পর্যন্ত; role line আলাদা আর recap-এ হুবহু ফেরে; #2-এ আলাদা honest limit block; "lineup-এ এর জায়গা" লাইন নেই | — |
 
-**পরেরটা: G4**
+**পরেরটা: G1**
