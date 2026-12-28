@@ -54,5 +54,6 @@ User (২০২৬-১২-২৪): *"ei 4ta loop hisabe ashbe… shudu ei 4ta ex
 | 8 | ২০২৬-১২-২৬ | [Wood Stove Fans](scripts/6-best-wood-stove-fans-2026.txt) | G2 | একটাই মাপ (fan চালু হতে stove top কত গরম লাগে) ছয় পিক আর villain-এ ফেরে, তারপর free test আর comment প্রশ্ন হয়; ৬ পিক, দামের কথা নেই | — |
 | 9 | ২০২৬-১২-২৭ | [Tri Fuel Generators](scripts/6-best-tri-fuel-generators-for-home-backup-2026.txt) | G3 | প্রতি পিকে natural gas running watt, গড় বাক্য 14.1 (BASE 10.7), প্রতিটা পিকের আলাদা role line, "কেউ test করেনি" লাইন বারবার নেই | — |
 | 10 | ২০২৬-১২-২৮ | [Drywall Banjo Taping Tools](scripts/6-best-drywall-banjo-taping-tools-2026.txt) | G4 | প্রতি পিকে একই তিন ভাগের রায় (cut · corners · cleanup), একই ক্রমে hook থেকে tail পর্যন্ত; role line আলাদা আর recap-এ হুবহু ফেরে; #2-এ আলাদা honest limit block; "lineup-এ এর জায়গা" লাইন নেই | — |
+| 11 | ২০২৬-১২-২৮ | [Cordless Work Lights](scripts/6-best-cordless-work-lights-for-garage-and-jobsite-2026.txt) | G1 | প্রতি পিকে একই দুই সংখ্যার হিসাব (big number · long number), hook থেকে free habit পর্যন্ত; পিক ২৩০–২৪০ শব্দ (BASE ~২০০); পিকে পিকে বেশি callback | — |
 
-**পরেরটা: G1**
+**পরেরটা: G2**
