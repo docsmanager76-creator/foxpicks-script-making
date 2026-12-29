@@ -1,0 +1,94 @@
+<!-- FORMAT: F4 -->
+##HOOK
+The biggest number on a wireless meat thermometer box is the one that tells you the least.
+
+It's the accuracy claim, plus or minus half a degree. It looks like science, and it makes one probe seem smarter than the next. Then AmazingRibs put a group of them against a calibrated reference, and every single one landed within a degree or two. Their conclusion: accuracy isn't a big differentiator.
+
+But America's Test Kitchen marked one down for being two degrees off. So who's right?
+
+Let's put the claim on trial. You'll hear the best case for it, the two things that ruin more dinners than a bad sensor, and a ruler check that no box prints. Four thermometers take the stand. All the product links are in the description.
+
+##CLAIM
+Here is the claim at full strength. A tighter number means better meat, so buy the tightest number.
+
+Exhibit one is the ThermoMaven G1 Wireless Meat Thermometer. The company says it's certified to plus or minus half a degree, using six sensors, five inside the meat and one outside. It responds in half a second. On paper, that's as good as this category gets.
+
+Now read the same page more slowly. One line gives the resolution as a hundredth of a degree, while the spec table further down says half a degree. Those can't both be right, and they're describing the same probe.
+
+A hundredth of a degree wouldn't help you anyway, because resolution is only how finely the screen slices the number. It doesn't make the number true.
+
+I also couldn't find a lab test of the G1 from an outlet I'd lean on. So for now, its half degree is a promise from the maker. Keep the G1 in mind, though, because it has a better argument than accuracy, and that comes later.
+
+##FOR
+First, the defense. Accuracy does matter, and there's a safety reason.
+
+The USDA wants poultry at a hundred and sixty-five degrees, ground meat at one sixty, and whole cuts of beef or pork at one forty-five with a three-minute rest. Those are minimums, so if your probe reads high, you can pull a chicken that isn't there yet.
+
+And misses do happen. That two-degree error in America's Test Kitchen's review came from an older TempSpike, the TP960.
+
+So look at its newer relative, the TempPro TempSpike Plus TP963 500-Foot Wireless Meat Thermometer with Long and Short Probes. It's rated at plus or minus one point eight degrees. Next to a half-degree probe, that sounds like a clear loser.
+
+Do the subtraction. One point eight, minus half a degree, is one point three. That's the entire gap you're being asked to shop on.
+
+You can close it for free by setting the alert two degrees higher. If chicken has to reach one sixty-five, set one sixty-seven. Even if the probe reads a full one point eight too high, the meat is still past the line. A thermometer that's wrong by a small, known amount is a thermometer you can work with.
+
+This one earns its spot for a different reason. You get two probes in two lengths, a long one for the brisket and a short one for thinner cuts. The company claims over forty-eight hours on a charge, and the ceramic handles are rated to a thousand and fifty degrees. The weak points: the listing never says how short the short probe is, it shows no warranty, and it mentions Bluetooth and radio, but no Wi-Fi. I found no lab test of this set, either.
+
+So the defense gets half a point. Accuracy matters. The last degree of it barely does.
+
+##DEPTH
+Now the prosecution, and it starts with a ruler.
+
+A wireless probe hides its battery and electronics inside the metal. Those parts need the meat around them as a heat shield. America's Test Kitchen says you generally have to bury these probes two to three inches deep.
+
+AmazingRibs published the minimum depth for six systems. The shallowest needs two inches, and the deepest needs three point one.
+
+Think about what that does to dinner. A thick steak is an inch and a half, so not one of those six can go straight down into it. Every one of them has to go in from the side.
+
+Side entry has its own catch. If you want the tip in the exact middle, the meat has to measure twice that minimum depth, in the direction the probe travels. That's four inches across for the shallowest probe, and more than six for the deepest. A strip steak can manage that lengthwise. A chicken tender can't.
+
+And this is where a perfect sensor gives you a wrong answer. The USDA says most food thermometers read within two to four degrees, but the reading is only correct in the right spot. Put a half-degree probe in the wrong place, and it will report the wrong place very precisely.
+
+Exhibit three shows both sides of that. The Typhur Sync Gold Wireless Meat Thermometer with 2 Slim Probes claims the same half a degree, and AmazingRibs did call its results accurate. But in their table it needs two point nine inches of meat, on a probe only three point four inches long. That leaves you half an inch of freedom.
+
+What helps is the five sensors along the shaft. AmazingRibs says more sensors make up for less than perfect placement. You also get two probes, a base that runs without a phone, and a heat rating of nine hundred and thirty-two degrees, though the listing shows no warranty. It suits a roast or a whole bird. For thin chops, it's the wrong shape.
+
+##SIGNAL
+The second charge is worse, because you don't see it happen.
+
+America's Test Kitchen had one thermometer that read within three tenths of a degree. They called it a heartbreaker, because it sometimes disconnected when they were a single room away from the oven, and it didn't warn them. That one used a wired probe with a Bluetooth link, but the lesson carries over. The most accurate reading in the world is useless if it stopped ten minutes ago.
+
+The range on the box won't save you either, since that's normally measured in the open with nothing in the way. Their testers saw some Bluetooth models quit within ten feet.
+
+Remember the G1's better argument? This is it. ThermoMaven prints two ranges: three thousand feet in the open, and seven hundred feet with obstacles. By the company's own numbers, walls and trees cost you more than three quarters of the distance. It uses a lower radio frequency than Bluetooth to reach the base, then Wi-Fi to reach your phone. The base has its own screen, and the warranty runs eighteen months.
+
+The last witness is the odd one. The CHEF iQ Sense Gen 3 Smart Wireless Meat Thermometer has no accuracy figure on its listing. It just says maximum accuracy, which isn't a number.
+
+So does it read badly? Tom's Guide put a CHEF iQ Sense in a mug of ice, and it showed thirty-two degrees, right where it should be. That review dates from January 2025, so it's probably an earlier version than this one. Still, the brand that skipped the number passed the simplest test there is.
+
+It has four sensors in the meat, one outside, a slim probe, Wi-Fi, and a hub that talks to you out loud. The warranty is three years, the longest I found here. But the hub has to sit close to the probe, and the temperatures live in the app, so a dead phone leaves you guessing. The company now claims fifty hours of battery, where Tom's Guide listed forty for the one it reviewed.
+
+##VERDICT
+So, the verdict. Does accuracy matter? Yes, as an entry ticket. No, as a tiebreaker.
+
+Anything within two degrees can cook a safe dinner, if you set the alert to match and put the tip in the right spot. After that, buy for the meat and the distance.
+
+If you cook thin and thick cuts, take the TempSpike Plus, for the short probe. If your grill is far from the kitchen, or behind a couple of walls, the G1 makes the strongest case. For big roasts, two at a time, go with the Typhur. And if you want to be walked through the cook by an app, that's the CHEF iQ.
+
+Notice that none of those reasons is a decimal point.
+
+##ICETEST
+You can also run this trial at home, on whatever you own now.
+
+Fill a tall glass with ice, add just enough cold water to fill the gaps, and stir. Slide the probe in past its minimum line, and keep it off the sides and the bottom. The USDA says to wait at least thirty seconds. It should read thirty-two.
+
+If it says thirty-four, you've learned that it reads two degrees high near freezing. Check it against a second thermometer in hot food before you trust it on chicken.
+
+Then grab a ruler. Measure from the tip to that line, and compare it with the meat you cook most. That takes ten seconds, and it tells you more than the box does.
+
+##TAIL
+Before you order, look for one thing on the product page: the minimum insertion depth. I couldn't find it on any of these four listings, and the Typhur figure came from AmazingRibs. If it's missing, ask the maker, because it decides what you can cook.
+
+The links are below, and prices change often, so look before you buy.
+
+Then try the ice test and post your result, with the brand. Did you get thirty-two? And what's the thinnest cut you've tried to put a wireless probe in? A few dozen honest readings in the comments would beat any number printed on a box.
